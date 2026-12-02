@@ -1,0 +1,47 @@
+﻿@model IEnumerable<P1>
+@{
+    ViewData["Title"] = "Home Page";
+}
+<div class="container">
+    <div class="row">
+        @foreach (var product in Model)
+        {
+            <div class="col-md-3 mb-4">
+                <div class="card h-100">
+
+                    <img src="@product.Image"
+                         class="card-img-top"
+                         alt="@product.Name">
+
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            @product.Name
+                        </h5>
+
+                        <p class="text-danger fw-bold">
+                            @product.Price VNĐ
+                        </p>
+
+                        <p>
+                            Danh mục:
+                            @product.Category?.Name
+                        </p>
+
+                        <a asp-controller="Product"
+                           asp-action="ByCategory"
+                           asp-route-id="@product.CategoryId"
+                           class="btn btn-primary">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+           
+
+              
+        }
+    </div>
+        
+</div>
+        

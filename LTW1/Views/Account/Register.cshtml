@@ -1,0 +1,36 @@
+﻿@model LTW1.ViewModel.RegisterViewModel;
+@{
+	ViewData["Title"] = "Đăng ký";
+}
+<div class="d-flex justify-content-center">
+	<form method="post">
+		@Html.AntiForgeryToken()
+		<div class="mb-3">
+			<label asp-for="FullName" class="form-label"></label>
+			<input asp-for="FullName"class="form-control" placeholder="Nguyen Van A" />
+			<span asp-validation-for="FullName" class="text-danger"></span>
+		</div>
+		<div class="mb-3">
+			<label asp-for="Email" class="form-label"></label>
+			<input asp-for="Email" class="form-control" placeholder="NguyenVanA@email.com" />
+			<span asp-validation-for="Email" class="text-danger"></span>
+		</div>
+		<div class="mb-3">
+			<label asp-for="Password" class="form-label"></label>
+			<input asp-for="Password" class="form-control"/>
+			<span asp-validation-for="Password" class="text-danger"></span>
+		</div>
+		<div class="mb-3">
+			<label asp-for="ConfirmPassword" class="form-label"></label>
+			<input asp-for="ConfirmPassword" class="form-control"/>
+			<span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+		</div>
+		<button type="submit" class="btn btn-primary  ">Đăng ký</button>
+	</form>
+</div>
+
+@section Scripts {
+	@{
+		await Html.RenderPartialAsync("_ValidationScriptsPartial");
+	}
+}
