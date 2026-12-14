@@ -1,6 +1,7 @@
 using LTW1.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
+using Microsoft.EntityFrameworkCore;
 
 namespace LTW1.Controllers
 {
@@ -15,9 +16,10 @@ namespace LTW1.Controllers
 
         public IActionResult Index()
         {
-            List<P1> products = _context.P1s.ToList();
-            return View(products);
+    
+            return View();
         }
+        
 
 
         public IActionResult Privacy()
@@ -33,9 +35,12 @@ namespace LTW1.Controllers
         public IActionResult ByCategory(int id)
         {
             var products = _context.P1s
-                .Where(p => p.CategoryId == id).ToList();
-            return View("Index", "products");
+                .Include(p => p.Category)
+                .Where(p => p.CategoryId == id)
+                .ToList();
 
+            return View("~/Views/Home/Bycategory.cshtml",products);
         }
     }
 }
+

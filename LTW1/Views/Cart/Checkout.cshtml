@@ -1,0 +1,78 @@
+﻿@using LTW1.Models
+@model List<CartItem>
+
+@{
+    ViewData["Title"] = "Thanh Toán";
+    var total = Model.Sum(x => x.Total);
+}
+
+<h2>Thanh Toán</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Sản phẩm</th>
+            <th>Số lượng</th>
+            <th>Giá</th>
+            <th>Tổng</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>@item.Quantity</td>
+                <td>@($"{item.Price:N0} đ")</td>
+                <td>@($"{item.Total:N0} đ")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h4>Tổng tiền: @($"{total:N0} đ")</h4>
+
+<form asp-action="Checkout" method="post">
+
+    <div class="mb-3">
+        <label>Họ và tên</label>
+        <input type="text"
+               name="customerName"
+               class="form-control"
+               required />
+    </div>
+
+    <div class="mb-3">
+        <label>Số điện thoại</label>
+        <input type="text"
+               name="phone"
+               class="form-control"
+               required />
+    </div>
+
+    <div class="mb-3">
+        <label>Địa chỉ nhận hàng</label>
+        <input type="text"
+               name="address"
+               class="form-control"
+               required />
+    </div>
+
+    <div class="mb-3">
+        <label>Ghi chú</label>
+        <textarea name="note"
+                  class="form-control"></textarea>
+    </div>
+
+    <button type="submit"
+            class="btn btn-success">
+        Thanh Toán Ngay
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Quay lại giỏ hàng
+    </a>
+
+</form>

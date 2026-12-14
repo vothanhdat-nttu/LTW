@@ -10,8 +10,8 @@
     <link rel="stylesheet" href="~/LTW1.styles.css" asp-append-version="true" />
 </head>
 
-    <header>
-        <body>
+   
+    <body>
 
             <header id="header">
                 <div class="container">
@@ -25,34 +25,104 @@
 
                         <!-- Menu -->
                         <div class="menu">
+                    
                             <a href="/">Trang chủ</a>
+                    <a href="/Product/Index"
+                       style="color:red">
+                        Quản lý sản phẩm
+                    </a>
                           <div class="dropdown">
                             <a href="#">Điện Thoại</a>
                             <div class="dropdown-content">
-                                <a href="">IPHONE</a>
-                                <a href="">SAMSUNG</a>
-                                <a href="">XIAOMI</a>
-                                <a href="">OPPO</a>
+                                <a href="/Home/ByCategory/1">IPHONE</a>
+                                <a href="/Home/ByCategory/2">SAMSUNG</a>
+                                <a href="/Home/ByCategory/3">XIAOMI</a>
+                                <a href="/Home/ByCategory/4">OPPO</a>
                             </div>
+
                           </div>
+                 
+                       
+    
+                            @if (User.Identity?.IsAuthenticated == true)
+                            {
+                                <li class="nav-item">
+                                    <span class="nav-link text-dark">
+                                        <i class="bi bi-person-circle"></i> @User.Identity.Name
+                                    </span>
+                                </li>
+                                <li class="nav-item">
+                                    <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                                        <button type="submit" class="btn btn-link nav-link text-dark">Đăng xuất</button>
+                                    </form>
+                                </li>
+                            }
+                            else
+                            {
+                              
+                                   <a href="/Account/Register">Đăng ký</a>
+                                
+                                     <a href="/Account/Login">Đăng nhập</a>
+                               
+                            }
+                        
                          
-                            <a href="/Account/Login">Đăng nhập</a>
-                            <a href="/Account/Register">Đăng ký</a>
-                            <a href="/Cart">🛒 Giỏ hàng</a>
+                           
+                            <a href="/Cart/Index">🛒 Giỏ hàng</a>
                         </div>
+                      
 
                     </div>
 
                 </div>
-            </header>
+            
 
             <main>
                 @RenderBody()
             </main>
 
-            <footer id="footer">
-                <p>© 2026 DATSTORE. All Rights Reserved.</p>
-            </footer>
-        @RenderSection("Scripts", required: false)
-        </body>
+        <footer class="dat-footer">
+            <div class="footer-container">
+
+                <div class="footer-section footer-about">
+                    <h2>DAT <span>STORE</span></h2>
+                    <p>
+                        DAT STORE – Chuyên cung cấp điện thoại chính hãng,
+                        giá tốt, chất lượng uy tín và dịch vụ tận tâm.
+                    </p>
+                </div>
+
+             
+
+                <div class="footer-section">
+                    <h3>CHÍNH SÁCH</h3>
+                    <ul>
+                        <li><a href="#">Chính sách bảo hành</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách vận chuyển</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>THÔNG TIN LIÊN HỆ</h3>
+                    <p>📍 Địa chỉ: Việt Nam</p>
+                    <p>📞 Hotline: 0123 456 789</p>
+                    <p>✉ Email: datstore@gmail.com</p>
+                    <p>🌐 Website: DAT STORE</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 <strong>DAT STORE</strong>. All Rights Reserved.</p>
+                <p>Designed with ❤️ by DAT STORE</p>
+            </div>
+        </footer>
+        <script src="~/lib/jquery/dist/jquery.min.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+        @await RenderSectionAsync("Scripts", required: false)
+    </body>
+
 </html>

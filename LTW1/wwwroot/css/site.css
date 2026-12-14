@@ -36,6 +36,7 @@
         color: black !important;
         font-weight: 600;
         padding:20px;
+        border-radius:20px;
     }
 
         .menu a:hover {
@@ -44,7 +45,7 @@
         }
 .dropdown {
     position: relative;
-    ;
+    
 }
 
 .dropdown-content {
@@ -56,12 +57,13 @@
     background: white;
     box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
     z-index: 1000;
+
 }
 
     .dropdown-content a {
         display: block;
         background: #f5f5f5;
-        padding: 15px 20px;
+        padding:  20px;
         color: #333;
         text-decoration: none;
         font-weight: 900;
@@ -79,13 +81,387 @@
     display: block;
     color: #333;
     text-decoration: none;
-    padding: 10px;
+    padding: 20px;
+}
+.nav-item button {
+    font-weight:600;
+    padding:20px;
+    border-radius: 20px;
+}
+.nav-item button:hover {
+    color:white !important;
+    background-color: black;;
+}
+.login-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #e5e5e5;
+   
 }
 
-#footer {
-    margin-top: 50px;
-    text-align: center;
-    padding: 20px;
-    background: #222;
-    color: white;
+
+.login-card {
+    width: 500px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+     
 }
+
+.login-title {
+    text-align: center;
+    color: blue;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.btn-login {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: blue;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .btn-login:hover {
+        background-color:cornflowerblue;
+    }
+
+.register-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+    .register-link a {
+        text-decoration: none;
+        color: blue;
+        font-weight: 600;
+    }
+
+.register-container {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #e5e5e5;
+}
+.register-card {
+    width: 500px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.register-title {
+    color: blue;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+.form-control {
+    height: 50px;
+    border-radius: 10px;
+}
+.btn-register {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: blue;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .btn-register:hover {
+        background-color: cornflowerblue;
+    }
+
+.login-link {
+    margin-top: 15px;
+    text-align: center;
+}
+
+    .login-link a {
+        text-decoration: none;
+        color: blue;
+        font-weight: 600;
+    }
+
+.datstore-banner {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+    .datstore-banner img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+/* HERO CAROUSEL */
+#heroSlide {
+    width: 100%;
+    margin: 0 auto 30px;
+    overflow: hidden;
+}
+
+    #heroSlide .carousel-inner {
+        border-radius: 15px;
+    }
+
+    #heroSlide .carousel-item img {
+        width: 100%;
+        height: 650px;
+        display: block;
+        object-fit:cover;
+    }
+
+    /* Nút chuyển slide */
+    #heroSlide .carousel-control-prev,
+    #heroSlide .carousel-control-next {
+        width: 5%;
+    }
+
+    #heroSlide .carousel-control-prev-icon,
+    #heroSlide .carousel-control-next-icon {
+        background-color: rgba(0,0,0,.4);
+        border-radius: 50%;
+        padding: 20px;
+    }
+
+    /* Dấu chấm */
+    #heroSlide .carousel-indicators button {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+    }
+
+/* Mobile */
+@media (max-width:768px) {
+    #heroSlide .carousel-item img {
+        height: 220px;
+    }
+}
+
+/* Tiêu đề */
+.hot-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin: 20px 0 30px;
+}
+.hot-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 30px 0;
+}
+.dat-footer {
+    background: #101713;
+    color: #fff;
+    padding: 45px 6% 0;
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 35px;
+    max-width: 1300px;
+    margin: auto;
+    padding-bottom: 35px;
+}
+
+.footer-section h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 18px;
+    color: #fff;
+}
+
+    .footer-section h2 span {
+        color: blue;
+    }
+
+.footer-section h3 {
+    color: blue;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.footer-section p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+    .footer-section ul li {
+        margin-bottom: 12px;
+    }
+
+        .footer-section ul li a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+            .footer-section ul li a:hover {
+                color: blue;
+                padding-left: 5px;
+            }
+
+.footer-bottom {
+    border-top: 1px solid #34423a;
+    text-align: center;
+    padding: 20px 10px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+    .footer-bottom strong {
+        color: blue;
+    }
+
+@media (max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}
+body {
+    background: #f5f7fb;
+}
+
+.card {
+    border: none !important;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all .35s ease;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,.15);
+    }
+
+.card-img-top {
+    height: 300px;
+    object-fit: contain;
+    padding: 20px;
+    background: #fff;
+}
+
+.card-title {
+    font-size: 26px;
+    font-weight: 700;
+    min-height: 75px;
+    color: #111;
+}
+
+
+
+.card-body p {
+    color: #666;
+    font-size: 16px;
+}
+
+.btn-success {
+    height: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: #198754;
+    transition: .3s;
+}
+
+    .btn-success:hover {
+        transform: scale(1.03);
+    }
+
+.btn-outline-primary {
+    height: 50px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 12px;
+}
+
+    .btn-outline-primary:hover {
+        transform: scale(1.03);
+    }
+
+/* HOT Badge */
+
+.product-hot {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff0033;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    z-index: 10;
+}
+
+/* Kho hàng */
+
+.stock-text {
+    color: #198754;
+    font-weight: 600;
+}
+
+/* Giá */
+
+.product-price {
+    color: #dc3545;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.product-old-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 18px;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .card-img-top {
+        height: 220px;
+    }
+
+    .card-title {
+        font-size: 20px;
+    }
+
+    .product-price {
+        font-size: 24px;
+    }

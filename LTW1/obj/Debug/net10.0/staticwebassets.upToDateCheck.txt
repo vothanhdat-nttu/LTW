@@ -61,6 +61,11 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\logo\banner.png
+wwwroot\logo\banner1.webp
+wwwroot\logo\banner2.png
+wwwroot\logo\banner3.webp
+wwwroot\logo\banner4.png
 wwwroot\logo\Designer.png
 C:\Users\ASUS\source\repos\LTW1\LTW1\wwwroot\css\site.css
 C:\Users\ASUS\source\repos\LTW1\LTW1\wwwroot\favicon.ico

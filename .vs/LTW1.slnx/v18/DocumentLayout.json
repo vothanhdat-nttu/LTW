@@ -3,56 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\LTW1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\home\\bycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\home\\bycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\models\\p1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\models\\p1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\viewmodel\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\models\\prdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\models\\prdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|c:\\users\\asus\\source\\repos\\ltw1\\ltw1\\extensions\\sessionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6D672DF-98E1-719A-DA37-D14A24A478D7}|LTW1\\LTW1.csproj|solutionrelative:ltw1\\extensions\\sessionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,168 +62,188 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\User.cs",
-              "RelativeDocumentMoniker": "LTW1\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\User.cs",
-              "RelativeToolTip": "LTW1\\Models\\User.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:40:39.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "LTW1\\Views\\Account\\Register.cshtml",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Account\\Register.cshtml",
-              "RelativeToolTip": "LTW1\\Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ByCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Home\\ByCategory.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Home\\ByCategory.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Home\\ByCategory.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Home\\ByCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-01T15:51:36.535Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "LTW1\\Controllers\\AccountController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "LTW1\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAACkAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T15:43:28.433Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T03:35:56.991Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "LTW1\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "LTW1\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowCkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T11:05:14.653Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "LTW1\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "LTW1\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAACYAAAAAAAAAAADwvzoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-01T07:33:45.297Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "LTW1\\Views\\Home\\Index.cshtml",
               "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "LTW1\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-01T06:36:59.295Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T03:35:51.95Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "P1.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\P1.cs",
-              "RelativeDocumentMoniker": "LTW1\\Models\\P1.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\P1.cs",
-              "RelativeToolTip": "LTW1\\Models\\P1.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T11:17:19.425Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\appsettings.json",
-              "RelativeDocumentMoniker": "LTW1\\appsettings.json",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\appsettings.json",
-              "RelativeToolTip": "LTW1\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-01T11:10:06.717Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Program.cs",
-              "RelativeDocumentMoniker": "LTW1\\Program.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Program.cs",
-              "RelativeToolTip": "LTW1\\Program.cs",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "LTW1\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "LTW1\\Controllers\\AccountController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T01:40:04.472Z"
+              "WhenOpened": "2026-12-09T03:34:41.182Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "LTW1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "LTW1\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABeAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACAAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T01:05:41.259Z"
+              "WhenOpened": "2026-12-09T03:25:32.143Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "RegisterViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\ViewModel\\RegisterViewModel.cs",
-              "RelativeDocumentMoniker": "LTW1\\ViewModel\\RegisterViewModel.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\ViewModel\\RegisterViewModel.cs",
-              "RelativeToolTip": "LTW1\\ViewModel\\RegisterViewModel.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA7wBkAAAAAAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAC0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T03:20:10.643Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T03:19:36.17Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T03:18:44.017Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "LTW1\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "LTW1\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwGIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T16:11:33.906Z"
+              "WhenOpened": "2026-12-09T03:16:35.442Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LTW1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LTW1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T03:10:39.396Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T00:28:12.835Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "LTW1\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "LTW1\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T00:28:00.217Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "PrdContext.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\PrdContext.cs",
-              "RelativeDocumentMoniker": "LTW1\\Models\\PrdContext.cs",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Models\\PrdContext.cs",
-              "RelativeToolTip": "LTW1\\Models\\PrdContext.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Title": "SessionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Extensions\\SessionExtension.cs",
+              "RelativeDocumentMoniker": "LTW1\\Extensions\\SessionExtension.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Extensions\\SessionExtension.cs",
+              "RelativeToolTip": "LTW1\\Extensions\\SessionExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T11:05:40.452Z"
+              "WhenOpened": "2026-12-09T00:27:39.312Z",
+              "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "LTW1\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "LTW1\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAE4AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-01T07:31:34.161Z"
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "LTW1\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\LTW1\\LTW1\\Controllers\\CartController.cs",
+              "RelativeToolTip": "LTW1\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T00:25:55.231Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
